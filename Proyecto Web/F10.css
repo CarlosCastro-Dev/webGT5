@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(130, 5, 12);
+}
+.logoF10 {
+    color: red;
+    display: block;
+    width: 10%;
+    margin: 0 auto;
+}
+#tabla {
+    color: black;
+    text-align: center;
+    border-collapse: collapse;
+}
+th,td {
+    border: 2px double black;
+}
+.f10 {
+    width: 25%;
+}
+
+.especificaciones {
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    color: black;
+    font-family: cursive;
+    font-style: italic;
+    text-align: center;
+    flex-direction: column;
+
+}
+.flecha {
+    margin-left: 1450px;
+}

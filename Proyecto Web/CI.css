@@ -1,0 +1,29 @@
+body {
+    background-color: green;
+}
+.chevrolet{
+    width: 300px;
+}
+.logoCI {
+    display: block;
+    width: 30%;
+    margin: 0 auto;
+}
+#tabla {
+    color: black;
+    text-align: center;
+    border-collapse: collapse;
+}
+th,td {
+    border: 2px double black;
+}
+.flecha {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+.especificaciones{
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+}

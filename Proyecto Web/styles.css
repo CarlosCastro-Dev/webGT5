@@ -1,0 +1,23 @@
+body {
+    background-color: aqua;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.lista {
+    list-style-position: inside; /*esto sirve para juntar los numeros con los nombres en la lista*/
+}
+#portada {
+    width: 200px;
+}
+a{
+    color: black;
+    font-style: italic;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+#email {
+    width: 20%;
+}
